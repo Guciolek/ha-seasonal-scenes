@@ -1,0 +1,236 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Seasonal Scenes",
+        "description": "Your dashboards get a background that follows the time of day, the season and the holidays. You can change everything later.",
+        "data": {
+          "seasons": "Seasons",
+          "holidays": "Holidays",
+          "timing": "When the time of day changes",
+          "style": "Look of the cards"
+        },
+        "data_description": {
+          "seasons": "A season that is switched off is replaced by the one before it."
+        }
+      },
+      "times": {
+        "title": "Start times",
+        "description": "Each part of the day lasts until the next one starts.",
+        "data": {
+          "dawn": "Dawn",
+          "morning": "Morning",
+          "day": "Day",
+          "evening": "Evening",
+          "night": "Night"
+        }
+      }
+    },
+    "error": {
+      "no_season": "Choose at least one season.",
+      "same_times": "Each part of the day needs a different time."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Seasonal Scenes",
+        "description": "What would you like to change?\n\nLike it? You can support the project: {links}",
+        "menu_options": {
+          "scene": "Scene on screen",
+          "calendar": "Seasons and holidays",
+          "timing": "Time of day",
+          "look": "Dark or light"
+        }
+      },
+      "scene": {
+        "title": "Scene on screen",
+        "data": {
+          "automatic": "Automatic",
+          "scene": "Scene"
+        },
+        "data_description": {
+          "automatic": "Scenes change by themselves.",
+          "scene": "Choosing another scene turns Automatic off."
+        }
+      },
+      "calendar": {
+        "title": "Seasons and holidays",
+        "data": {
+          "seasons": "Seasons",
+          "holidays": "Holidays",
+          "christmas_start": "Christmas from (day of December)",
+          "christmas_end": "Christmas until (day of January)",
+          "easter_before": "Easter: days before Easter Sunday",
+          "easter_calendar": "Easter date"
+        },
+        "data_description": {
+          "seasons": "A season that is switched off is replaced by the one before it.",
+          "easter_before": "7 = from Palm Sunday. Easter scenes end after Easter Monday."
+        }
+      },
+      "timing": {
+        "title": "Time of day",
+        "data": {
+          "timing": "When the time of day changes"
+        },
+        "data_description": {
+          "timing": "Sunrise and sunset are calculated for your home location."
+        }
+      },
+      "times": {
+        "title": "Start times",
+        "description": "Each part of the day lasts until the next one starts.",
+        "data": {
+          "dawn": "Dawn",
+          "morning": "Morning",
+          "day": "Day",
+          "evening": "Evening",
+          "night": "Night"
+        }
+      },
+      "look": {
+        "title": "Dark or light",
+        "data": {
+          "style": "Look of the cards"
+        },
+        "data_description": {
+          "style": "Dark is easiest to read on every picture."
+        }
+      }
+    },
+    "error": {
+      "no_season": "Choose at least one season.",
+      "same_times": "Each part of the day needs a different time."
+    },
+    "abort": {
+      "not_loaded": "The integration is not running. Enable it and try again."
+    }
+  },
+  "selector": {
+    "seasons": {
+      "options": {
+        "winter": "Winter",
+        "spring": "Spring",
+        "summer": "Summer",
+        "autumn": "Autumn"
+      }
+    },
+    "holidays": {
+      "options": {
+        "christmas": "Christmas",
+        "easter": "Easter"
+      }
+    },
+    "timing": {
+      "options": {
+        "sun": "With sunrise and sunset",
+        "fixed": "At fixed times"
+      }
+    },
+    "style": {
+      "options": {
+        "dark": "Dark (recommended)",
+        "light": "Light",
+        "device": "Same as the phone or computer"
+      }
+    },
+    "easter_calendar": {
+      "options": {
+        "western": "Western",
+        "orthodox": "Orthodox"
+      }
+    },
+    "scene": {
+      "options": {
+        "winter_dawn": "Winter – dawn",
+        "winter_morning": "Winter – morning",
+        "winter_day": "Winter – day",
+        "winter_evening": "Winter – evening",
+        "winter_night": "Winter – night",
+        "spring_dawn": "Spring – dawn",
+        "spring_morning": "Spring – morning",
+        "spring_day": "Spring – day",
+        "spring_evening": "Spring – evening",
+        "spring_night": "Spring – night",
+        "summer_dawn": "Summer – dawn",
+        "summer_morning": "Summer – morning",
+        "summer_day": "Summer – day",
+        "summer_evening": "Summer – evening",
+        "summer_night": "Summer – night",
+        "autumn_dawn": "Autumn – dawn",
+        "autumn_morning": "Autumn – morning",
+        "autumn_day": "Autumn – day",
+        "autumn_evening": "Autumn – evening",
+        "autumn_night": "Autumn – night",
+        "christmas_dawn": "Christmas – dawn",
+        "christmas_morning": "Christmas – morning",
+        "christmas_day": "Christmas – day",
+        "christmas_evening": "Christmas – evening",
+        "christmas_night": "Christmas – night",
+        "easter_dawn": "Easter – dawn",
+        "easter_morning": "Easter – morning",
+        "easter_day": "Easter – day",
+        "easter_evening": "Easter – evening",
+        "easter_night": "Easter – night",
+        "off": "No scene (previous theme)"
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "scene": {
+        "name": "Scene",
+        "state": {
+          "winter_dawn": "Winter – dawn",
+          "winter_morning": "Winter – morning",
+          "winter_day": "Winter – day",
+          "winter_evening": "Winter – evening",
+          "winter_night": "Winter – night",
+          "spring_dawn": "Spring – dawn",
+          "spring_morning": "Spring – morning",
+          "spring_day": "Spring – day",
+          "spring_evening": "Spring – evening",
+          "spring_night": "Spring – night",
+          "summer_dawn": "Summer – dawn",
+          "summer_morning": "Summer – morning",
+          "summer_day": "Summer – day",
+          "summer_evening": "Summer – evening",
+          "summer_night": "Summer – night",
+          "autumn_dawn": "Autumn – dawn",
+          "autumn_morning": "Autumn – morning",
+          "autumn_day": "Autumn – day",
+          "autumn_evening": "Autumn – evening",
+          "autumn_night": "Autumn – night",
+          "christmas_dawn": "Christmas – dawn",
+          "christmas_morning": "Christmas – morning",
+          "christmas_day": "Christmas – day",
+          "christmas_evening": "Christmas – evening",
+          "christmas_night": "Christmas – night",
+          "easter_dawn": "Easter – dawn",
+          "easter_morning": "Easter – morning",
+          "easter_day": "Easter – day",
+          "easter_evening": "Easter – evening",
+          "easter_night": "Easter – night",
+          "off": "No scene (previous theme)"
+        },
+        "state_attributes": {
+          "automatic": {
+            "name": "Automatic"
+          },
+          "automatic_scene": {
+            "name": "Automatic scene"
+          },
+          "next_change": {
+            "name": "Next change"
+          }
+        }
+      }
+    },
+    "switch": {
+      "automatic": {
+        "name": "Automatic"
+      }
+    }
+  }
+}

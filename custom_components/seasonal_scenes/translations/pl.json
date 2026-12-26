@@ -1,0 +1,236 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Seasonal Scenes",
+        "description": "Panele dostaną tło, które zmienia się z porą dnia, porą roku i świętami. Wszystko można później zmienić.",
+        "data": {
+          "seasons": "Pory roku",
+          "holidays": "Święta",
+          "timing": "Kiedy zmienia się pora dnia",
+          "style": "Wygląd kart"
+        },
+        "data_description": {
+          "seasons": "Wyłączoną porę roku zastępuje poprzednia."
+        }
+      },
+      "times": {
+        "title": "Godziny",
+        "description": "Każda pora dnia trwa do początku następnej.",
+        "data": {
+          "dawn": "Świt",
+          "morning": "Ranek",
+          "day": "Dzień",
+          "evening": "Wieczór",
+          "night": "Noc"
+        }
+      }
+    },
+    "error": {
+      "no_season": "Wybierz co najmniej jedną porę roku.",
+      "same_times": "Każda pora dnia musi mieć inną godzinę."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Seasonal Scenes",
+        "description": "Co chcesz zmienić?\n\nPodoba się? Możesz wesprzeć projekt: {links}",
+        "menu_options": {
+          "scene": "Sceneria na ekranie",
+          "calendar": "Pory roku i święta",
+          "timing": "Pora dnia",
+          "look": "Ciemny czy jasny"
+        }
+      },
+      "scene": {
+        "title": "Sceneria na ekranie",
+        "data": {
+          "automatic": "Automatycznie",
+          "scene": "Sceneria"
+        },
+        "data_description": {
+          "automatic": "Scenerie zmieniają się same.",
+          "scene": "Wybranie innej scenerii wyłącza „Automatycznie”."
+        }
+      },
+      "calendar": {
+        "title": "Pory roku i święta",
+        "data": {
+          "seasons": "Pory roku",
+          "holidays": "Święta",
+          "christmas_start": "Boże Narodzenie od (dzień grudnia)",
+          "christmas_end": "Boże Narodzenie do (dzień stycznia)",
+          "easter_before": "Wielkanoc: ile dni przed niedzielą",
+          "easter_calendar": "Data Wielkanocy"
+        },
+        "data_description": {
+          "seasons": "Wyłączoną porę roku zastępuje poprzednia.",
+          "easter_before": "7 = od Niedzieli Palmowej. Scenerie wielkanocne kończą się po Poniedziałku Wielkanocnym."
+        }
+      },
+      "timing": {
+        "title": "Pora dnia",
+        "data": {
+          "timing": "Kiedy zmienia się pora dnia"
+        },
+        "data_description": {
+          "timing": "Wschód i zachód słońca są liczone dla lokalizacji domu."
+        }
+      },
+      "times": {
+        "title": "Godziny",
+        "description": "Każda pora dnia trwa do początku następnej.",
+        "data": {
+          "dawn": "Świt",
+          "morning": "Ranek",
+          "day": "Dzień",
+          "evening": "Wieczór",
+          "night": "Noc"
+        }
+      },
+      "look": {
+        "title": "Ciemny czy jasny",
+        "data": {
+          "style": "Wygląd kart"
+        },
+        "data_description": {
+          "style": "Ciemny jest najczytelniejszy na każdym obrazie."
+        }
+      }
+    },
+    "error": {
+      "no_season": "Wybierz co najmniej jedną porę roku.",
+      "same_times": "Każda pora dnia musi mieć inną godzinę."
+    },
+    "abort": {
+      "not_loaded": "Integracja nie działa. Włącz ją i spróbuj ponownie."
+    }
+  },
+  "selector": {
+    "seasons": {
+      "options": {
+        "winter": "Zima",
+        "spring": "Wiosna",
+        "summer": "Lato",
+        "autumn": "Jesień"
+      }
+    },
+    "holidays": {
+      "options": {
+        "christmas": "Boże Narodzenie",
+        "easter": "Wielkanoc"
+      }
+    },
+    "timing": {
+      "options": {
+        "sun": "Według wschodu i zachodu słońca",
+        "fixed": "O stałych godzinach"
+      }
+    },
+    "style": {
+      "options": {
+        "dark": "Ciemny (zalecany)",
+        "light": "Jasny",
+        "device": "Taki jak w telefonie lub komputerze"
+      }
+    },
+    "easter_calendar": {
+      "options": {
+        "western": "Zachodnia",
+        "orthodox": "Prawosławna"
+      }
+    },
+    "scene": {
+      "options": {
+        "winter_dawn": "Zima – świt",
+        "winter_morning": "Zima – ranek",
+        "winter_day": "Zima – dzień",
+        "winter_evening": "Zima – wieczór",
+        "winter_night": "Zima – noc",
+        "spring_dawn": "Wiosna – świt",
+        "spring_morning": "Wiosna – ranek",
+        "spring_day": "Wiosna – dzień",
+        "spring_evening": "Wiosna – wieczór",
+        "spring_night": "Wiosna – noc",
+        "summer_dawn": "Lato – świt",
+        "summer_morning": "Lato – ranek",
+        "summer_day": "Lato – dzień",
+        "summer_evening": "Lato – wieczór",
+        "summer_night": "Lato – noc",
+        "autumn_dawn": "Jesień – świt",
+        "autumn_morning": "Jesień – ranek",
+        "autumn_day": "Jesień – dzień",
+        "autumn_evening": "Jesień – wieczór",
+        "autumn_night": "Jesień – noc",
+        "christmas_dawn": "Boże Narodzenie – świt",
+        "christmas_morning": "Boże Narodzenie – ranek",
+        "christmas_day": "Boże Narodzenie – dzień",
+        "christmas_evening": "Boże Narodzenie – wieczór",
+        "christmas_night": "Boże Narodzenie – noc",
+        "easter_dawn": "Wielkanoc – świt",
+        "easter_morning": "Wielkanoc – ranek",
+        "easter_day": "Wielkanoc – dzień",
+        "easter_evening": "Wielkanoc – wieczór",
+        "easter_night": "Wielkanoc – noc",
+        "off": "Bez scenerii (poprzedni motyw)"
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "scene": {
+        "name": "Sceneria",
+        "state": {
+          "winter_dawn": "Zima – świt",
+          "winter_morning": "Zima – ranek",
+          "winter_day": "Zima – dzień",
+          "winter_evening": "Zima – wieczór",
+          "winter_night": "Zima – noc",
+          "spring_dawn": "Wiosna – świt",
+          "spring_morning": "Wiosna – ranek",
+          "spring_day": "Wiosna – dzień",
+          "spring_evening": "Wiosna – wieczór",
+          "spring_night": "Wiosna – noc",
+          "summer_dawn": "Lato – świt",
+          "summer_morning": "Lato – ranek",
+          "summer_day": "Lato – dzień",
+          "summer_evening": "Lato – wieczór",
+          "summer_night": "Lato – noc",
+          "autumn_dawn": "Jesień – świt",
+          "autumn_morning": "Jesień – ranek",
+          "autumn_day": "Jesień – dzień",
+          "autumn_evening": "Jesień – wieczór",
+          "autumn_night": "Jesień – noc",
+          "christmas_dawn": "Boże Narodzenie – świt",
+          "christmas_morning": "Boże Narodzenie – ranek",
+          "christmas_day": "Boże Narodzenie – dzień",
+          "christmas_evening": "Boże Narodzenie – wieczór",
+          "christmas_night": "Boże Narodzenie – noc",
+          "easter_dawn": "Wielkanoc – świt",
+          "easter_morning": "Wielkanoc – ranek",
+          "easter_day": "Wielkanoc – dzień",
+          "easter_evening": "Wielkanoc – wieczór",
+          "easter_night": "Wielkanoc – noc",
+          "off": "Bez scenerii (poprzedni motyw)"
+        },
+        "state_attributes": {
+          "automatic": {
+            "name": "Automatycznie"
+          },
+          "automatic_scene": {
+            "name": "Sceneria automatyczna"
+          },
+          "next_change": {
+            "name": "Następna zmiana"
+          }
+        }
+      }
+    },
+    "switch": {
+      "automatic": {
+        "name": "Automatycznie"
+      }
+    }
+  }
+}

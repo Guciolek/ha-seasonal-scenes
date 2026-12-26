@@ -1,0 +1,25 @@
+name: Tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {python: "3.13", plugin: "==0.13.236"} # oldest supported Home Assistant
+          - {python: "3.14", plugin: ""}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Install Home Assistant with the versions it pins
+        run: |
+          uv venv --python ${{ matrix.python }}
+          uv pip install "pytest-homeassistant-custom-component${{ matrix.plugin }}"
+          constraints=$(ls .venv/lib/python*/site-packages/homeassistant/package_constraints.txt)
+          uv pip install -c "$constraints" pytest-homeassistant-custom-component${{ matrix.plugin }} home-assistant-frontend habluetooth
+      - run: .venv/bin/python -m pytest -q

@@ -1,0 +1,17 @@
+{
+  "entity": {
+    "select": {
+      "scene": {
+        "default": "mdi:image-multiple"
+      }
+    },
+    "switch": {
+      "automatic": {
+        "default": "mdi:autorenew",
+        "state": {
+          "off": "mdi:autorenew-off"
+        }
+      }
+    }
+  }
+}
