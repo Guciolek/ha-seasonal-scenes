@@ -35,7 +35,6 @@ from .const import (
     CONF_STYLE,
     CONF_TIMING,
     DOMAIN,
-    DONATE_LINKS,
     EASTER_ORTHODOX,
     EASTER_WESTERN,
     SCENE_OFF,
@@ -192,7 +191,6 @@ class SeasonalScenesOptionsFlow(OptionsFlow):
         return self.async_show_menu(
             step_id="init",
             menu_options=["scene", "calendar", "timing", "look"],
-            description_placeholders={"links": DONATE_LINKS},
         )
 
     async def async_step_scene(

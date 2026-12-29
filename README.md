@@ -130,6 +130,14 @@ Companion app settings (Troubleshooting).
 **I want my old theme back.** Select **Turn scenes off** in the card, or remove the integration. Your previous default theme
 comes back by itself.
 
+## Known limitations
+
+Home Assistant has no public API for adding a theme from an integration. Seasonal Scenes therefore registers its theme
+directly in the frontend integration's internal theme registry (`hass.data["frontend_themes"]`) and fires the
+`themes_updated` event. This is a Home Assistant internal, not a supported interface, so a future Home Assistant update
+could break the scenes (the background would stop changing or the theme would disappear from the list). If that happens,
+please open an issue; the rest of Home Assistant keeps working and removing the integration restores your previous theme.
+
 ## About the pictures
 
 Every scene is a 3D render made by the scripts in [tools/render](tools/render). No stock photos or third-party models.

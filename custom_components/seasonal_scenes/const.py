@@ -22,8 +22,3 @@ STYLE_DEVICE = "device"
 EASTER_WESTERN = "western"
 EASTER_ORTHODOX = "orthodox"
 
-DONATE_LINKS = (
-    "[buycoffee.to](https://buycoffee.to/guciolek) · "
-    "[Buy Me a Coffee](https://buymeacoffee.com/guciolek) · "
-    "[GitHub Sponsors](https://github.com/sponsors/Guciolek)"
-)

@@ -35,7 +35,7 @@
     "step": {
       "init": {
         "title": "Seasonal Scenes",
-        "description": "Co chcesz zmienić?\n\nPodoba się? Możesz wesprzeć projekt: {links}",
+        "description": "Co chcesz zmienić?",
         "menu_options": {
           "scene": "Sceneria na ekranie",
           "calendar": "Pory roku i święta",

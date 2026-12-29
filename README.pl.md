@@ -116,6 +116,14 @@ aplikacji towarzyszącej (Rozwiązywanie problemów).
 **Chcę wrócić do starego motywu.** Wybierz w karcie **Wyłącz scenerie** albo usuń integrację. Poprzedni motyw domyślny
 wróci sam.
 
+## Znane ograniczenia
+
+Home Assistant nie ma publicznego sposobu na dodanie motywu przez integrację. Seasonal Scenes wpisuje więc swój motyw
+bezpośrednio do wewnętrznej listy motywów interfejsu (`hass.data["frontend_themes"]`) i wysyła zdarzenie `themes_updated`.
+To wewnętrzny element Home Assistanta, a nie oficjalny interfejs, więc przyszła aktualizacja Home Assistanta może
+zepsuć scenerie (tło przestanie się zmieniać albo motyw zniknie z listy). Jeśli tak się stanie, zgłoś problem; reszta
+Home Assistanta działa dalej, a usunięcie integracji przywraca poprzedni motyw.
+
 ## Skąd są obrazy
 
 Każda sceneria to render 3D wykonany skryptami z [tools/render](tools/render). Bez cudzych zdjęć i modeli.
